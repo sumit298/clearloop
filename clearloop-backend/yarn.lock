@@ -1126,10 +1126,10 @@
     webpack "5.105.4"
     webpack-node-externals "3.0.0"
 
-"@nestjs/common@^11.2.12":
-  version "11.2.12"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.12.tgz#3055cd5bcebe568648b4df71279a65e01c00c942"
-  integrity sha512-MEhkx87c5yx4hXo1Hm+Mt5CMdY/unJ9cYrcyWss6QyzRDcpiZ6WTTEG35nGM6Ib//YZ487Rdcp5oVYzCbz9/CQ==
+"@nestjs/common@^11.2.15":
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.15.tgz#e5eac5ad46759db01f304fe1c3af52129d6e4eda"
+  integrity sha512-8drNpzOzd91U8fKGXRfbvqMv8KVzQ+MG+pBQhTzkyWUK3NWewbU0RDsLpBDhff6tLxwmirVqvpkzmyN2D1L9NQ==
   dependencies:
     uid "2.0.2"
     file-type "21.3.4"
